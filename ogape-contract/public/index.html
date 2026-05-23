@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OG APE Contract</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 600px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 2.5rem;
+        }
+        
+        .contract-info {
+            background: #f7f9fc;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        
+        .info-item {
+            margin: 10px 0;
+        }
+        
+        .label {
+            font-weight: 600;
+            color: #667eea;
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        .value {
+            font-family: 'Courier New', monospace;
+            background: white;
+            padding: 10px;
+            border-radius: 5px;
+            word-break: break-all;
+            font-size: 0.9rem;
+        }
+        
+        .description {
+            color: #666;
+            line-height: 1.6;
+            margin: 20px 0;
+        }
+        
+        .powered-by {
+            text-align: center;
+            margin-top: 30px;
+            color: #999;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🦍 OG APE Contract</h1>
+        
+        <p class="description">
+            Welcome to the OG APE Solana smart contract project. This is a decentralized marketplace
+            built on the Solana blockchain using the Anchor framework.
+        </p>
+        
+        <div class="contract-info">
+            <div class="info-item">
+                <span class="label">Network:</span>
+                <div class="value">Mainnet</div>
+            </div>
+            
+            <div class="info-item">
+                <span class="label">Program ID:</span>
+                <div class="value" id="programId">CYCevzcYffJ7PK2fRTfJidsRa9eNF8XcMSdM2vvjijWR</div>
+            </div>
+        </div>
+        
+        <div class="powered-by">
+            Powered by Solana & Anchor
+        </div>
+    </div>
+    
+    <script type="module" src="/app.js"></script>
+</body>
+</html>
