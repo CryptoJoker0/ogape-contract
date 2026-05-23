@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.vite/
+
+# Lock files (keep package-lock.json)
+# pnpm-lock.yaml
+# yarn.lock
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Solana/Anchor
+target/
+.anchor/
+
+# Logs
+*.log
+npm-debug.log*

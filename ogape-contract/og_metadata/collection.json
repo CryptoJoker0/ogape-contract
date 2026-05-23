@@ -1,0 +1,34 @@
+{
+  "name": "OG_APE",
+  "symbol": "OGAPE",
+  "description": "THE FIRST OG ON X1",
+  "seller_fee_basis_points": 500,
+  "image": "collection.png",
+  "attributes": [
+    {
+      "trait_type": "Chain",
+      "value": "X1"
+    },
+    {
+      "trait_type": "Collection",
+      "value": "OG_APE"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "collection.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image",
+    "creators": [
+      {
+        "address": "9rMJNa5QiNakB45qyymGBNVcALrcHYvwnm15mQcZJfNK",
+        "share": 100
+      }
+    ]
+  }
+}
+CTRL + O
+

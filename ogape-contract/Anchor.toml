@@ -1,0 +1,9 @@
+ [workspace]
+members = ["programs/ogape"]
+
+[provider]
+cluster = "mainnet"
+wallet = "/data/data/com.termux/files/home/OG_APE_DEPLOY.json"
+
+[programs.localnet]
+ogape = "CYCevzcYffJ7PK2fRTfJidsRa9eNF8XcMSdM2vvjijWR"
